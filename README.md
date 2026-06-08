@@ -1,12 +1,12 @@
 # Wanderlust - Travel Listing Platform
 
-# Overview
+## Overview
 
 Wanderlust is a full-stack web application inspired by Airbnb that allows users to explore, create, edit, and manage travel listings. Users can register, log in securely, upload listing images, and share reviews with other users.
 
 The application is built using Node.js, Express.js, MongoDB, and EJS while following the MVC architecture.
 
-# Features
+## Features
 
 - User Registration and Login
 - Authentication and Authorization
@@ -18,7 +18,7 @@ The application is built using Node.js, Express.js, MongoDB, and EJS while follo
 - Flash Messages
 - Responsive User Interface
 
-#Tech Stack
+## Tech Stack
 
 ### Frontend
 - HTML
@@ -26,31 +26,31 @@ The application is built using Node.js, Express.js, MongoDB, and EJS while follo
 - Bootstrap
 - EJS
 
-#Backend
+### Backend
 - Node.js
 - Express.js
 
-#Database
+### Database
 - MongoDB Atlas
 - Mongoose
 
-#Authentication
+### Authentication
 - Passport.js
 - Express Session
 
-#Additional Tools
+### Additional Tools
 - Cloudinary
 - Multer
 - Mapbox API
 
-#Installation
+## Installation
 
 ```bash
 npm install
 npm start
 ```
 
-#Project Structure
+## Project Structure
 
 ```text
 Wanderlust/
@@ -64,7 +64,7 @@ Wanderlust/
 └── package.json
 ```
 
-# Learning Outcomes
+## Learning Outcomes
 
 - Implemented MVC Architecture
 - Developed CRUD Operations
@@ -73,13 +73,13 @@ Wanderlust/
 - Integrated Third-Party APIs
 - Worked with MongoDB and Mongoose
 
-# Future Enhancements
+## Future Enhancements
 
 - Search and Filter Functionality
 - Wishlist Feature
 - Booking System
 - User Dashboard
 
-# Author
+## Author
 
 Supriya Mahajan
